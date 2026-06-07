@@ -1,0 +1,36 @@
+{
+  "name": "url-shortner",
+  "version": "1.0.0",
+  "description": "Um encurtador de links",
+  "main": "index.js",
+  "scripts": {
+    "build:watch": "tsc -w",
+    "dev": "nodemon ./dist/index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "Viktor Gabriel",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@typegoose/typegoose": "^13.3.0",
+    "@types/mongoose": "^5.11.96",
+    "@typescript-eslint/eslint-plugin": "^8.60.1",
+    "@typescript-eslint/parser": "^8.60.1",
+    "cors": "^2.8.6",
+    "eslint": "^10.4.1",
+    "express": "^5.2.1",
+    "mogoose": "^0.0.1-security",
+    "mongodb": "^7.2.0",
+    "mongoose": "^9.6.3",
+    "nodemon": "^3.1.14",
+    "shortid": "^2.2.17",
+    "typescript": "^6.0.3"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.6",
+    "@types/shortid": "^2.2.0",
+    "tsx": "^4.22.4"
+  }
+}
